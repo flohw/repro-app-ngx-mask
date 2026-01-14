@@ -1,12 +1,12 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component, model } from '@angular/core';
+import { FormsModule } from '@angular/forms';
+import { InputZipComponent } from './input-zip.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [InputZipComponent, FormsModule],
   templateUrl: './app.html',
-  styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('repro-app');
+  protected readonly value = model(65432);
 }
